@@ -124,13 +124,16 @@ if (!$autorise) {
         }
 
         .carte {
-            padding: 32px;
+            display: flex;
+            flex: 1 1 auto;
+            flex-direction: column;
+            min-width: 0;
+            min-height: 0;
+            overflow: auto;
+            padding: 0;
             background: white;
             border-radius: 16px;
             box-shadow: 0 8px 30px rgba(20, 35, 65, .05);
-            position: absolute;
-            width: 100%;
-            height: 100%;
         }
 
         h1 {
