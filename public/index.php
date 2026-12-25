@@ -84,7 +84,10 @@ if (!$autorise) {
 
         body {
             margin: 0;
-            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            height: 100dvh;
             background: #f3f5f9;
             color: #172033;
             font-family: Arial, Helvetica, sans-serif;
@@ -92,20 +95,32 @@ if (!$autorise) {
 
         header {
             display: flex;
+            flex-shrink: 0;
+            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
             gap: 20px;
-            padding: 20px 6%;
-            background: white;
+            padding: 2px 6%;
+            background: linear-gradient(135deg, #1e2b2b 0%, #183f31 50%, #587e71 100%);
             border-bottom: 1px solid #e5e7eb;
         }
 
         header strong {
             font-size: 20px;
+            color: #aaa;
+        }
+
+        header p {
+            min-width: 0;
+            overflow-wrap: anywhere;
         }
 
         main {
-            margin: 50px auto;
+            display: flex;
+            flex: 1 0 160px;
+            min-height: 160px;
+            width: 100%;
+            margin: 5px 0;
         }
 
         .carte {
